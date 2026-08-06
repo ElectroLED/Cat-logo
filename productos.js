@@ -8,6 +8,14 @@ const productos = [
         aviso: "nuevo"
     },
     {
+        nombre: "Tubo LED PIXEL RGB Dinámico",
+        categoria: "Cintas y Neón",
+        precio: 45000, // Modificá este número por el precio real
+        imagen: "https://i.postimg.cc/y6Mss188/tubo-led-rgb.png", //
+        descripcion: "¡La última tendencia mundial! Efectos de luces en movimiento (persecución, arcoíris, fuego). Ideal para setups gamer, eventos o decoración moderna.",
+        aviso: "nuevo"
+    },
+    {
         nombre: "Led NEON Flex Naranja por metro",
         categoria: "Cintas y Neón",
         precio: 3500,
