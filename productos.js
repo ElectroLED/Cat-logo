@@ -10,8 +10,8 @@ const productos = [
     {
         nombre: "Tubo LED PIXEL RGB Dinámico",
         categoria: "Cintas y Neón",
-        precio: 45000, // Modificá este número por el precio real
-        imagen: "https://i.postimg.cc/y6Mss188/tubo-led-rgb.png", //
+        precio: 35000, 
+        imagen: "https://i.postimg.cc/vHd85r6M/D-NQ-NP-2X-948365-MLA110418821811-042026-F.webp", //
         descripcion: "¡La última tendencia mundial! Efectos de luces en movimiento (persecución, arcoíris, fuego). Ideal para setups gamer, eventos o decoración moderna.",
         aviso: "nuevo"
     },
